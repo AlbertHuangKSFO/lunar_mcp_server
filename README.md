@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/alberthuangksfo-lunar-mcp-server-badge.png)](https://mseep.ai/app/alberthuangksfo-lunar-mcp-server)
+
 # Lunar Calendar MCP Server
 
 [![GitHub Repository](https://img.shields.io/badge/GitHub-AlbertHuangKSFO/lunar_mcp_server-blue?style=flat&logo=github)](https://github.com/AlbertHuangKSFO/lunar_mcp_server)
